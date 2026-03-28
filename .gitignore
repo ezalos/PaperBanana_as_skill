@@ -1,0 +1,25 @@
+# ABOUTME: Git ignore rules for the PaperBanana skill package.
+# ABOUTME: Excludes the vendored clone, run archive, secrets, and OS files.
+
+# Vendored PaperBanana clone (created by install.sh)
+PaperBanana/
+
+# Run archive (generated outputs, potentially large)
+runs/
+
+# Secrets
+.envrc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+
+# Python
+__pycache__/
+*.pyc

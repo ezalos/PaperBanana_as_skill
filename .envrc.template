@@ -1,0 +1,8 @@
+# PaperBanana environment variables
+# Copy this file to .envrc in your PaperBanana clone directory:
+#   cp .envrc.template /path/to/PaperBanana/.envrc
+# Fill in your Gemini API key, then run:
+#   direnv allow
+
+export GEMINI_API_KEY="your-gemini-api-key-here"
+export GOOGLE_API_KEY="$GEMINI_API_KEY"
